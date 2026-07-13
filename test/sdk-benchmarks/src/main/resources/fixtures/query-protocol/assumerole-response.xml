@@ -1,9 +1,9 @@
 <AssumeRoleResponse xmlns="https://sts.amazonaws.com/doc/2011-06-15/">
   <AssumeRoleResult>
     <Credentials>
-      <AccessKeyId>ASIAIOSFODNN7EXAMPLE</AccessKeyId>
-      <SecretAccessKey>wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY</SecretAccessKey>
-      <SessionToken>FwoGZXIvYXdzEBYaDHqa0AP1</SessionToken>
+      <AccessKeyId>xxxxxxx</AccessKeyId>
+      <SecretAccessKey>xxxxxxx</SecretAccessKey>
+      <SessionToken>xxxxxxx</SessionToken>
       <Expiration>2024-01-15T12:00:00Z</Expiration>
     </Credentials>
     <AssumedRoleUser>
